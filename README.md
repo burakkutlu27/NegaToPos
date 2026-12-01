@@ -1,5 +1,9 @@
 # NegaToPos
 
+> A free, privacy-first web app that converts film negatives into positive images entirely in your browser.
+
+**Live:** <https://negatopos.burakkutlu.com/> · **Portfolio:** <https://www.burakkutlu.com/en/projects/negatopos/>
+
 Negatif film tarama/fotoğraflarını **tarayıcıda** pozitife çeviren ücretsiz araç.
 
 Görseller sunucuya gönderilmez — tüm işlem Canvas + Web Worker ile cihazınızda yapılır.

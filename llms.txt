@@ -1,0 +1,26 @@
+# NegaToPos
+
+> NegaToPos is a free, browser-based tool that converts scanned or photographed film negatives into positive images. It removes the orange mask of colour negative film automatically and offers white balance and tone controls. All processing happens locally with HTML5 Canvas and a Web Worker; images are never uploaded to a server.
+
+The interface is in Turkish.
+
+## Features
+
+- Colour and black-and-white negative support
+- Automatic orange-mask removal / white balance sampled from the film border
+- Eyedropper for manual white balance from the film edge
+- Brightness, contrast, saturation, colour temperature and gamma controls
+- Tone presets: Auto, Soft, Vivid, Cool
+- Before/after comparison slider
+- Multiple images, single and batch PNG download
+- Privacy-first: no backend, files stay in browser memory
+
+## Links
+
+- Live app: https://negatopos.burakkutlu.com/
+- Source code (MIT): https://github.com/burakkutlu27/NegaToPos
+- Portfolio page: https://www.burakkutlu.com/en/projects/negatopos/
+
+## Author
+
+Built by Burak Kutlu (Frontend Web Developer, Istanbul) — https://www.burakkutlu.com/
